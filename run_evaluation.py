@@ -5,7 +5,7 @@ from scam_classifier import build_scam_classifier_chain
 from evaluation import evaluate_predictions
 
 
-DATASET_PATH = r"C:\Users\Neeraj\SCMGUARDAI\dataset.csv"
+DATASET_PATH = r"C:\Users\NeerajM\SCMGUARDAI\dataset.csv"
 CACHE_PATH = "predictions.json"
 
 
