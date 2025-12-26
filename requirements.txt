@@ -1,0 +1,9 @@
+streamlit==1.39.0
+pydantic==2.10.4
+pydantic-core==2.27.2
+langchain==0.2.14
+langchain-google-genai==1.0.10
+google-generativeai==0.7.2
+python-dotenv==1.0.1
+requests==2.32.3
+annotated-types==0.7.0
