@@ -7,3 +7,5 @@ google-generativeai==0.7.2
 python-dotenv==1.0.1
 requests==2.32.3
 annotated-types==0.7.0
+
+#"python -m pip install -r requirements.txt"
