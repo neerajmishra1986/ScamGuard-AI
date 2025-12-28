@@ -4,7 +4,7 @@ from dotenv import load_dotenv
 load_dotenv()
 
 GOOGLE_API_KEY = os.getenv("GOOGLE_API_KEY")
-TAVILY_API_KEY = os.getenv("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")
+TAVILY_API_KEY = os.getenv("")
 
 
 if not GOOGLE_API_KEY:
