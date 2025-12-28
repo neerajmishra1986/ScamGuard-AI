@@ -7,7 +7,7 @@ from prompt import scam_detection_prompt
 from schema import ScamDetectionResult
 from config import GOOGLE_API_KEY
 
-DATASET_PATH = r"C:\Users\NeerajM\SCMGUARDAI\dataset.csv"
+DATASET_PATH = r"\Users\NeerajM\SCMGUARDAI\dataset.csv"
 
 def build_scam_classifier_chain():
     # Load dataset once
